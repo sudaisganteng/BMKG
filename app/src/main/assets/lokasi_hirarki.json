@@ -1,0 +1,143 @@
+[
+  { "code": "33", "name": "PROVINSI JAWA TENGAH" },
+
+  { "code": "33.01", "name": "Kab. Cilacap" },
+  { "code": "33.01.01", "name": "Kec. Kedungreja" },
+  { "code": "33.01.01.2001", "name": "Desa Tambakreja" },
+
+  { "code": "33.02", "name": "Kab. Banyumas" },
+  { "code": "33.02.24", "name": "Kec. Purwokerto Barat" },
+  { "code": "33.02.24.1001", "name": "Kel. Karanglewas Lor" },
+
+  { "code": "33.03", "name": "Kab. Purbalingga" },
+  { "code": "33.03.01", "name": "Kec. Kemangkon" },
+  { "code": "33.03.01.2001", "name": "Desa Panican" },
+
+  { "code": "33.04", "name": "Kab. Banjarnegara" },
+  { "code": "33.04.01", "name": "Kec. Susukan" },
+  { "code": "33.04.01.2001", "name": "Desa Derik" },
+
+  { "code": "33.05", "name": "Kab. Kebumen" },
+  { "code": "33.05.01", "name": "Kec. Ayah" },
+  { "code": "33.05.01.2001", "name": "Desa Argopeni" },
+
+  { "code": "33.06", "name": "Kab. Purworejo" },
+  { "code": "33.06.01", "name": "Kec. Grabag" },
+  { "code": "33.06.01.2001", "name": "Desa Aglik" },
+
+  { "code": "33.07", "name": "Kab. Wonosobo" },
+  { "code": "33.07.01", "name": "Kec. Wadaslintang" },
+  { "code": "33.07.01.2001", "name": "Desa Kaligowong" },
+
+  { "code": "33.08", "name": "Kab. Magelang" },
+  { "code": "33.08.01", "name": "Kec. Salaman" },
+  { "code": "33.08.01.2001", "name": "Desa Kalisalak" },
+
+  { "code": "33.09", "name": "Kab. Boyolali" },
+  { "code": "33.09.01", "name": "Kec. Selo" },
+  { "code": "33.09.01.2001", "name": "Desa Suroteleng" },
+
+  { "code": "33.10", "name": "Kab. Klaten" },
+  { "code": "33.10.01", "name": "Kec. Prambanan" },
+  { "code": "33.10.01.2001", "name": "Desa Sanggrahan" },
+
+  { "code": "33.11", "name": "Kab. Sukoharjo" },
+  { "code": "33.11.01", "name": "Kec. Weru" },
+  { "code": "33.11.01.2001", "name": "Desa Grogol" },
+
+  { "code": "33.12", "name": "Kab. Wonogiri" },
+  { "code": "33.12.01", "name": "Kec. Pracimantoro" },
+  { "code": "33.12.01.2001", "name": "Desa Sumberagung" },
+
+  { "code": "33.13", "name": "Kab. Karanganyar" },
+  { "code": "33.13.01", "name": "Kec. Jatipuro" },
+  { "code": "33.13.01.2001", "name": "Desa Jatiwarno" },
+
+  { "code": "33.14", "name": "Kab. Sragen" },
+  { "code": "33.14.01", "name": "Kec. Kalijambe" },
+  { "code": "33.14.01.2001", "name": "Desa Jetis Karangpung" },
+
+  { "code": "33.15", "name": "Kab. Grobogan" },
+  { "code": "33.15.01", "name": "Kec. Kedungjati" },
+  { "code": "33.15.01.2001", "name": "Desa Klitikan" },
+
+  { "code": "33.16", "name": "Kab. Blora" },
+  { "code": "33.16.01", "name": "Kec. Jati" },
+  { "code": "33.16.01.2001", "name": "Desa Doplang" },
+
+  { "code": "33.17", "name": "Kab. Rembang" },
+  { "code": "33.17.01", "name": "Kec. Sumber" },
+  { "code": "33.17.01.2001", "name": "Desa Sekarsari" },
+
+  { "code": "33.18", "name": "Kab. Pati" },
+  { "code": "33.18.01", "name": "Kec. Sukolilo" },
+  { "code": "33.18.01.2001", "name": "Desa Baleadi" },
+
+  { "code": "33.19", "name": "Kab. Kudus" },
+  { "code": "33.19.01", "name": "Kec. Kaliwungu" },
+  { "code": "33.19.01.2001", "name": "Desa Kaliwungu" },
+
+  { "code": "33.20", "name": "Kab. Jepara" },
+  { "code": "33.20.01", "name": "Kec. Kedung" },
+  { "code": "33.20.01.2001", "name": "Desa Sowan Kidul" },
+
+  { "code": "33.21", "name": "Kab. Demak" },
+  { "code": "33.21.01", "name": "Kec. Mranggen" },
+  { "code": "33.21.01.2001", "name": "Desa Mranggen" },
+
+  { "code": "33.22", "name": "Kab. Semarang" },
+  { "code": "33.22.01", "name": "Kec. Getasan" },
+  { "code": "33.22.01.2001", "name": "Desa Jetak" },
+
+  { "code": "33.23", "name": "Kab. Temanggung" },
+  { "code": "33.23.01", "name": "Kec. Bulu" },
+  { "code": "33.23.01.2001", "name": "Desa Bansari" },
+
+  { "code": "33.24", "name": "Kab. Kendal" },
+  { "code": "33.24.01", "name": "Kec. Plantungan" },
+  { "code": "33.24.01.2001", "name": "Desa Curug" },
+
+  { "code": "33.25", "name": "Kab. Batang" },
+  { "code": "33.25.01", "name": "Kec. Wonotunggal" },
+  { "code": "33.25.01.2001", "name": "Desa Brokoh" },
+
+  { "code": "33.26", "name": "Kab. Pekalongan" },
+  { "code": "33.26.01", "name": "Kec. Kandangserang" },
+  { "code": "33.26.01.2001", "name": "Desa Tajur" },
+
+  { "code": "33.27", "name": "Kab. Pemalang" },
+  { "code": "33.27.01", "name": "Kec. Moga" },
+  { "code": "33.27.01.2001", "name": "Desa Banyumudal" },
+
+  { "code": "33.28", "name": "Kab. Tegal" },
+  { "code": "33.28.01", "name": "Kec. Margasari" },
+  { "code": "33.28.01.2001", "name": "Desa Kalisalak" },
+
+  { "code": "33.29", "name": "Kab. Brebes" },
+  { "code": "33.29.01", "name": "Kec. Salem" },
+  { "code": "33.29.01.2001", "name": "Desa Panjang" },
+
+  { "code": "33.71", "name": "Kota Magelang" },
+  { "code": "33.71.01", "name": "Kec. Magelang Selatan" },
+  { "code": "33.71.01.1001", "name": "Kel. Tidar Selatan" },
+
+  { "code": "33.72", "name": "Kota Surakarta" },
+  { "code": "33.72.01", "name": "Kec. Laweyan" },
+  { "code": "33.72.01.1001", "name": "Kel. Penumping" },
+
+  { "code": "33.73", "name": "Kota Salatiga" },
+  { "code": "33.73.01", "name": "Kec. Argomulyo" },
+  { "code": "33.73.01.1001", "name": "Kel. Noborejo" },
+
+  { "code": "33.74", "name": "Kota Semarang" },
+  { "code": "33.74.01", "name": "Kec. Semarang Tengah" },
+  { "code": "33.74.01.1004", "name": "Kel. Sekayu" },
+
+  { "code": "33.75", "name": "Kota Pekalongan" },
+  { "code": "33.75.01", "name": "Kec. Pekalongan Barat" },
+  { "code": "33.75.01.1001", "name": "Kel. Medono" },
+
+  { "code": "33.76", "name": "Kota Tegal" },
+  { "code": "33.76.01", "name": "Kec. Tegal Selatan" },
+  { "code": "33.76.01.1001", "name": "Kel. Kalinyamat Wetan" }
+]
